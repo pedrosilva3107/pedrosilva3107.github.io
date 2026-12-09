@@ -19,8 +19,8 @@ const TRADUCOES = {
       'I keep systems running and build the ones that are missing. I support users and applications, look after Linux servers and databases, and develop the internal systems Alcatraz Segurança uses every day.',
     'Gosto de ficar entre as pessoas e a tecnologia: entender o problema de quem usa o sistema, desenhar a solução e colocar para rodar. Hoje faço suporte a usuários e aplicações, cuido de servidores Linux e bancos de dados e desenvolvo sistemas web que já estão em produção.':
       'I like working between people and technology: understanding the problem of whoever uses the system, designing the solution and putting it into production. Today I support users and applications, look after Linux servers and databases, and develop web systems that are already in production.',
-    'Estou cursando Sistemas de Informação e meu próximo passo é atuar como analista de sistemas, levantando requisitos, melhorando processos e sustentando as aplicações das quais uma empresa depende. Para chegar lá, estou estudando C# / .NET.':
-      'I am studying Information Systems, and my next step is to work as a systems analyst: gathering requirements, improving processes and supporting the applications a company depends on. To get there, I am studying C# / .NET.',
+    'Estou cursando Sistemas de Informação e meu próximo passo é atuar como analista de sistemas, levantando requisitos, melhorando processos e sustentando as aplicações das quais uma empresa depende.':
+      'I am studying Information Systems, and my next step is to work as a systems analyst: gathering requirements, improving processes and supporting the applications a company depends on.',
     'Ver projetos': 'See projects',
     '5º B Com · Exército Brasileiro': '5th Signal Battalion · Brazilian Army',
     'Torre de antena VHF': 'VHF antenna tower',
@@ -177,8 +177,8 @@ const TRADUCOES = {
       'Mantengo los sistemas funcionando y construyo los que faltan. Doy soporte a usuarios y aplicaciones, administro servidores Linux y bases de datos y desarrollo los sistemas internos que Alcatraz Segurança usa todos los días.',
     'Gosto de ficar entre as pessoas e a tecnologia: entender o problema de quem usa o sistema, desenhar a solução e colocar para rodar. Hoje faço suporte a usuários e aplicações, cuido de servidores Linux e bancos de dados e desenvolvo sistemas web que já estão em produção.':
       'Me gusta estar entre las personas y la tecnología: entender el problema de quien usa el sistema, diseñar la solución y ponerla en marcha. Hoy doy soporte a usuarios y aplicaciones, administro servidores Linux y bases de datos y desarrollo sistemas web que ya están en producción.',
-    'Estou cursando Sistemas de Informação e meu próximo passo é atuar como analista de sistemas, levantando requisitos, melhorando processos e sustentando as aplicações das quais uma empresa depende. Para chegar lá, estou estudando C# / .NET.':
-      'Estoy cursando Sistemas de Información y mi próximo paso es trabajar como analista de sistemas: levantar requisitos, mejorar procesos y sostener las aplicaciones de las que depende una empresa. Para llegar allí, estoy estudiando C# / .NET.',
+    'Estou cursando Sistemas de Informação e meu próximo passo é atuar como analista de sistemas, levantando requisitos, melhorando processos e sustentando as aplicações das quais uma empresa depende.':
+      'Estoy cursando Sistemas de Información y mi próximo paso es trabajar como analista de sistemas: levantar requisitos, mejorar procesos y sostener las aplicaciones de las que depende una empresa.',
     'Ver projetos': 'Ver proyectos',
     '5º B Com · Exército Brasileiro': '5.º Batallón de Comunicaciones · Ejército Brasileño',
     'Torre de antena VHF': 'Torre de antena VHF',
